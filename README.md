@@ -1,6 +1,8 @@
 # Python Product Scraper
 
-An automated **Python e-commerce web scraper** built with **BeautifulSoup4** and **Requests** that extracts structured product titles, pricing, and catalog attributes into clean **CSV** datasets for downstream analysis.
+**Case Study:** [Quantum Software Labs — Python Product Scraper](https://quantumsoftwarelabs.dev/work/python-product-scraper)
+
+An automated **Python e-commerce web scraper** engineered at **[Quantum Software Labs](https://quantumsoftwarelabs.dev)** using **BeautifulSoup4** and **Requests** to extract structured product titles, pricing, and catalog attributes into clean **CSV** datasets for downstream analysis.
 
 ---
 
@@ -30,6 +32,6 @@ python pythonproductscraper.py
 
 ---
 
-## Author
+## Author & Studio
 
-Built by **[Abdullah Al Nahin](https://github.com/Abdullah-Al-Nahin)** — [Portfolio](https://abdullah-al-nahin.github.io)
+Built by **[Abdullah Al Nahin](https://quantumsoftwarelabs.dev/team/abdullah-al-nahin)** at **[Quantum Software Labs](https://quantumsoftwarelabs.dev)** ([Portfolio](https://abdullah-al-nahin.github.io)).
